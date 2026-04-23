@@ -1,0 +1,68 @@
+const products = [
+  {
+    id: 1,
+    name: 'Smartwatch Pro X',
+    price: 2500000,
+    description: 'Smartwatch tercanggih dengan fitur pemantauan kesehatan lengkap. Desain elegan yang cocok untuk segala acara. Baterai tahan hingga 7 hari pemakaian normal.',
+    image: 'https://picsum.photos/400/400?random=1',
+    category: 'Elektronik',
+  },
+  {
+    id: 2,
+    name: 'Jaket Denim Streetwear',
+    price: 450000,
+    description: 'Jaket denim berkualitas tinggi dengan potongan modern. Nyaman dipakai sepanjang hari dan sangat stylish. Tersedia dalam berbagai ukuran dari S hingga XL.',
+    image: 'https://picsum.photos/400/400?random=2',
+    category: 'Fashion',
+  },
+  {
+    id: 3,
+    name: 'Kopi Arabika Premium',
+    price: 125000,
+    description: 'Biji kopi pilihan dari dataran tinggi Gayo. Memiliki aroma yang kuat dan rasa yang unik. Dikemas secara higienis untuk menjaga kesegaran biji kopi.',
+    image: 'https://picsum.photos/400/400?random=3',
+    category: 'Makanan',
+  },
+  {
+    id: 4,
+    name: 'Sepatu Running Ultra',
+    price: 850000,
+    description: 'Sepatu lari yang ringan dan empuk untuk performa maksimal. Menggunakan teknologi bantalan terbaru untuk mengurangi risiko cedera. Desain aerodinamis yang sangat keren.',
+    image: 'https://picsum.photos/400/400?random=4',
+    category: 'Olahraga',
+  },
+  {
+    id: 5,
+    name: 'Keyboard Mechanical RGB',
+    price: 1200000,
+    description: 'Keyboard gaming dengan switch mechanical yang responsif. Dilengkapi dengan lampu RGB yang dapat dikustomisasi sesuka hati. Sangat awet hingga puluhan juta kali klik.',
+    image: 'https://picsum.photos/400/400?random=5',
+    category: 'Elektronik',
+  },
+  {
+    id: 6,
+    name: 'Kacamata Anti-Blue Light',
+    price: 350000,
+    description: 'Kacamata yang melindungi mata dari paparan sinar biru layar gadget. Frame yang ringan dan nyaman digunakan dalam waktu lama. Sangat direkomendasikan bagi pekerja kantor dan gamer.',
+    image: 'https://picsum.photos/400/400?random=6',
+    category: 'Fashion',
+  },
+  {
+    id: 7,
+    name: 'Tas Ransel Outdoor',
+    price: 600000,
+    description: 'Tas ransel berkapasitas besar dengan bahan tahan air yang kuat. Memiliki banyak kompartemen untuk menata barang bawaan Anda. Cocok untuk kegiatan mendaki maupun traveling jauh.',
+    image: 'https://picsum.photos/400/400?random=7',
+    category: 'Olahraga',
+  },
+  {
+    id: 8,
+    name: 'Botol Minum Stainless',
+    price: 150000,
+    description: 'Botol minum berbahan stainless steel yang tahan karat dan awet. Mampu menjaga suhu air panas maupun dingin hingga 12 jam lamanya. Ramah lingkungan dan mudah untuk dibersihkan.',
+    image: 'https://picsum.photos/400/400?random=8',
+    category: 'Hobi',
+  },
+];
+
+export default products;
